@@ -8,7 +8,7 @@
 
  **Please do not report security vulnerabilities through public GitHub issues.**
 
- You may submit a report using the "Report a Vulnerability" function above.
+ You may submit a report using the "Report a vulnerability" function above.
 
 ## What to include
 
@@ -27,4 +27,4 @@ If a breaking change is required, we provide mitigations/workarounds in the advi
 
 ## Contact
 
-For non‑security questions, use normal issue templates. For **security**, use the "Report a Vulnerability" function above.
+For non‑security questions, use normal issue templates. For **security**, use the "Report a vulnerability" function above.
