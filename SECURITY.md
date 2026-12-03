@@ -6,7 +6,8 @@
 
  ## Security Vulnerability Reporting
 
- **Please do not report security vulnerabilities through public GitHub issues.**
+> [!IMPORTANT]
+> **Please do not report security vulnerabilities through public GitHub issues.**
 
  You may submit a report using the "Report a vulnerability" function above.
 
