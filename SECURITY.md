@@ -2,30 +2,21 @@
 
 ## Overview
 
-IBM takes the security of its open-source projects seriously. This policy explains **how to report vulnerabilities**, **how we coordinate disclosure**, and **what reporters and users can expect**.
-
-## Security Vulnerability Reporting
-
 > [!IMPORTANT]
-> **Please do not report security vulnerabilities through public GitHub issues.**
+> **This repository is not maintained**.
 
-You may submit a report using the "Report a vulnerability" function of the "Security and quality" tab (or just above this text if you're already there).
+It is provided "as-is", without warranties or guarantees. Use it at your own risk. IBM does not monitor or remediate security issues in this repository.
 
-## What to include
+## Reporting
 
-- Affected component/version, commit(s), PoC (if available), impact, and environment.
-- Suggested remediation or workaround (optional).
+Do not submit vulnerability reports for this repository. Issues, pull requests, or security reports will neither be triaged nor addressed.
 
-## Coordinated Disclosure
+## Risk Notice
 
-We collaborate privately to validate and fix; then as needed publish an **IBM Security Advisory** (and CVE where appropriate) with patched releases and mitigation notes. If the issue spans multiple ecosystems/vendors, we may follow **multi-party coordination** practices (FIRST/CERT/CISA VINCE).
+This repository may contain vulnerabilities and may depend on outdated third-party components.
 
-## Versioning, Releases & Backports
+Consumers should perform their own risk assessment and testing, including dependency scanning and SBOM generation (SPDX/CycloneDX).
 
-We ship patched releases and note whether **backports** are feasible.
+## License & Warranty
 
-If a breaking change is required, we provide mitigations/workarounds in the advisory.
-
-## Contact
-
-For non-security questions, use normal issue templates. For **security**, use the "Report a vulnerability" function discussed above.
+This repository license governs permissible use. There is no support, no patches, and no coordinated disclosure process for this repo.
